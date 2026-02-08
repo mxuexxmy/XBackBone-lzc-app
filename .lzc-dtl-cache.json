@@ -1,0 +1,30 @@
+{
+  "name": "XBackBone",
+  "package": "xyz.mxue.xbackbone",
+  "description": "BackBone是一款简洁轻量级的PHP文件管理器，支持即时分享工具ShareX和*NIX系统，支持图片、GIF、视频、代码、格式化文本、pdf的上传和显示，以及文件的下载和上传。",
+  "homepage": "https://github.com/sergix44/XBackBone",
+  "author": "sergix44",
+  "app_features": [],
+  "subdomain": "xbackbone",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "xbackbone_80_80": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_lscr.io_linuxserver_xbackbone_latest": {
+    "originalImage": "lscr.io/linuxserver/xbackbone:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/linuxserver/xbackbone:fabc60ffc6131fca",
+    "timestamp": "2025-03-09T05:24:55.205Z"
+  },
+  "xbackbone_volume_/config_action": "emptyDir",
+  "xbackbone_volume_/config_location": "app_data"
+}

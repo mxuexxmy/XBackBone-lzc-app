@@ -1,0 +1,25 @@
+lzc-sdk-version: "0.1"
+name: XBackBone
+package: xyz.mxue.xbackbone
+version: 0.0.1
+description: BackBone是一款简洁轻量级的PHP文件管理器，支持即时分享工具ShareX和*NIX系统，支持图片、GIF、视频、代码、格式化文本、pdf的上传和显示，以及文件的下载和上传。
+homepage: https://github.com/sergix44/XBackBone
+author: sergix44
+application:
+  subdomain: xbackbone
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://xbackbone.xyz.mxue.xbackbone.lzcapp:80/
+services:
+  xbackbone:
+    image: registry.lazycat.cloud/mxuexxmy/linuxserver/xbackbone:fabc60ffc6131fca
+    environment:
+      - PUID=1000
+      - PGID=1000
+      - TZ=Etc/UTC
+    binds:
+      - /lzcapp/var/config:/config
